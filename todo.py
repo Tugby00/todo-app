@@ -14,8 +14,8 @@ while True:
     gorevler.append(isim)
 
 print("Görevlerin:")
-for gorev in gorevler:
-    print("-", gorev)
+for i, gorev in enumerate(gorevler, start=1):
+    print(f"{i}. {gorev}")
 
 with open("gorevler.txt", "w", encoding="utf-8") as f:
     for gorev in gorevler:
